@@ -6,8 +6,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{08C85465-E07C-4F90-9448-F7E19595B37B}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>_9pr</RootNamespace>
-    <AssemblyName>9pr</AssemblyName>
+    <RootNamespace>pr9</RootNamespace>
+    <AssemblyName>pr9</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
@@ -64,7 +64,8 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Classes\Knight.cs" />
-    <Compile Include="Classes\MediumKnight.cs" />
+    <Compile Include="Classes\LightKnight.cs" />
+    <Compile Include="Classes\HeavyKnight.cs" />
     <Compile Include="MainWindow.xaml.cs">
       <DependentUpon>MainWindow.xaml</DependentUpon>
       <SubType>Code</SubType>
@@ -96,11 +97,10 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup />
   <ItemGroup>
-    <Content Include="Images\gold.jfif" />
-    <Content Include="Images\iron.jfif" />
-    <Content Include="Images\wood.jfif" />
+    <Resource Include="Images\gold.jfif" />
+    <Resource Include="Images\iron.jfif" />
+    <Resource Include="Images\wood.jfif" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

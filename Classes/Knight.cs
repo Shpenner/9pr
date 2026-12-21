@@ -1,22 +1,15 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace _9pr.Classes
+namespace pr9.Classes
 {
     public class Knight
     {
-        public int Health {  get; set; }
-        public Knight()
-        {
-            this.Health = Health;
-        }
+        public int Health { get; private set; } = 100;
 
-        private void Attack(int health)
+        public virtual void TakeDamage(int damage)
         {
-            Health -= 10;
+            if (damage > 0)
+                Health = Math.Max(0, Health - damage);
         }
     }
 }

@@ -1,21 +1,27 @@
-﻿<Window x:Class="_9pr.MainWindow"
+﻿<Window x:Class="pr9.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:_9pr"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        <Label Content="Label" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Height="102" Width="211" BorderBrush="#FFD03030"/>
-        <Label Content="Label" HorizontalAlignment="Left" Margin="282,10,0,0" VerticalAlignment="Top" Height="102" Width="211" BorderBrush="#FFD03030"/>
-        <Label Content="Label" HorizontalAlignment="Left" Margin="579,10,0,0" VerticalAlignment="Top" Height="102" Width="211" BorderBrush="#FFD03030"/>
-        <Image Source="C:\Users\student-a502.PERMAVIAT\Desktop\9pr\Images\wood.jfif" HorizontalAlignment="Left" Height="190" Margin="10,112,0,0" VerticalAlignment="Top" Width="206"/>
-        <Image Source="C:\Users\student-a502.PERMAVIAT\Desktop\9pr\Images\iron.jfif" HorizontalAlignment="Left" Height="190" Margin="247,112,0,0" VerticalAlignment="Top" Width="206"/>
-        <Image Source="C:\Users\student-a502.PERMAVIAT\Desktop\9pr\Images\gold.jfif" HorizontalAlignment="Left" Height="190" Margin="539,112,0,0" VerticalAlignment="Top" Width="206"/>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="35,365,0,0" VerticalAlignment="Top" Height="59" Width="131"/>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="269,360,0,0" VerticalAlignment="Top" Height="59" Width="131"/>
-        <Button Content="Button" HorizontalAlignment="Left" Margin="579,360,0,0" VerticalAlignment="Top" Height="59" Width="131"/>
+        Title="pr9" Height="390" Width="800" MinHeight="370" MinWidth="680">
+    <UniformGrid Columns="3">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <Label Content="Обычный воин"/>
+            <Image Source="Images/wood.jfif" Width="190" Height="190"/>
+            <Label x:Name="health1" Content="Жизни: 100"/>
+            <Button Content="Нанести урон" Height="30" Click="Button1_Click"/>
+        </StackPanel>
 
-    </Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <Label Content="Воин в лёгких доспехах"/>
+            <Image Source="Images/iron.jfif" Width="190" Height="190"/>
+            <Label x:Name="health2" Content="Жизни: 100"/>
+            <Button Content="Нанести урон" Height="30" Click="Button2_Click"/>
+        </StackPanel>
+
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <Label Content="Воин в тяжёлых доспехах"/>
+            <Image Source="Images/gold.jfif" Width="190" Height="190"/>
+            <Label x:Name="health3" Content="Жизни: 100"/>
+            <Button Content="Нанести урон" Height="30" Click="Button3_Click"/>
+        </StackPanel>
+    </UniformGrid>
 </Window>
